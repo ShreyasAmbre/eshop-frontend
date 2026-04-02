@@ -6,6 +6,8 @@ import Signup from './pages/Signup'
 import Login from './pages/Login'
 import PublicLayout from './pages/PublicLayout'
 import MainLayout from './pages/MainLayout'
+import Verify from './pages/Verify'
+import VerifyEmail from './pages/VerifyEmail'
 
 const router = createBrowserRouter([
   {
@@ -13,7 +15,9 @@ const router = createBrowserRouter([
     element: <PublicLayout />,
     children: [
       { path: '/signup', element: <Signup /> },
-      { path: '/login', element: <Login /> }
+      { path: '/login', element: <Login /> },
+      { path: '/verify', element: <Verify /> },
+      { path: '/verify/:token', element: <VerifyEmail /> }
     ]
   },
   {

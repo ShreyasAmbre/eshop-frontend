@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Card,
-  CardAction,
   CardContent,
   CardDescription,
   CardFooter,
@@ -58,8 +57,6 @@ const Signup = () => {
       toast.error(error.response.data.message);
     }
   }
-
-
 
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-100">
